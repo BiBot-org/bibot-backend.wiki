@@ -1,4 +1,4 @@
-<h1><a href="">home</a></h1>
+<h1><a href="">bibot-backend wiki</a></h1>
 <h1>😀planning</h1>
 <ul>
  <li><a href="https://github.com/BiBot-org/bibot-backend/wiki/ERD-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8">ERD</a></li>
