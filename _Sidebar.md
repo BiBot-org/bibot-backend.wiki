@@ -16,7 +16,7 @@
  
 <li><h3><a href="https://github.com/BiBot-org/bibot-backend/wiki/%EC%98%81%EC%88%98%EC%A6%9D-Service-API-%EB%AA%85%EC%84%B8%EC%84%9C">🧾 영수증 Service API 명세서</a></h3></li>
 
-<li><h3><a href="https://github.com/BiBot-org/bibot-backend/wiki/%EC%98%81%EC%88%98%EC%A6%9D-Service-API-%EB%AA%85%EC%84%B8%EC%84%9C">🧾 Global cache server 구축 </a></h3></li>
+<li><h3><a href="https://github.com/BiBot-org/bibot-backend/wiki/Global-cache-server">🧾 Global cache server 구축 </a></h3></li>
 
 <li><h3><a href="https://github.com/BiBot-org/bibot-backend/wiki/%EC%98%81%EC%88%98%EC%A6%9D-Service-API-%EB%AA%85%EC%84%B8%EC%84%9C">🧾 Clova OCR API 연동</a></h3></li>
 
