@@ -8,7 +8,7 @@
  
 <li><h3><a href="https://github.com/BiBot-org/bibot-backend/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90-%EA%B5%AC%EC%84%B1%EB%8F%84">🏛 아키텍쳐 구성도</a></h3></li>
  
-<li><h3><a href="https://github.com/BiBot-org/bibot-backend/wiki/%EC%9C%A0%EC%A0%80-Service-API-%EB%AA%85%EC%84%B8%EC%84%9C">👤 # 유저 Service API 명세서</a></h3></li>
+<li><h3><a href="https://github.com/BiBot-org/bibot-backend/wiki/%EC%9C%A0%EC%A0%80-Service-API-%EB%AA%85%EC%84%B8%EC%84%9C">👤 유저 Service API 명세서</a></h3></li>
  
 <li><h3><a href="https://github.com/BiBot-org/bibot-backend/wiki/%EC%B9%B4%EB%93%9C-Service-API-%EB%AC%B8%EC%84%9C">💳 카드 Service API 문서</a></h3></li>
  
