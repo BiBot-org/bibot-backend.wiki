@@ -1,4 +1,3 @@
-<h1><a href="">bibot-backend wiki</a></h1>
 <h1>⏱version</h1>
 <details>
 <summary><h2>0.0.1</h2></summary>
